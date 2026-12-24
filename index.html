@@ -2,13 +2,11 @@
 <html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>Futsal Arena</title>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#08131f">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="application-name" content="Futsal Arena">
-<meta name="apple-mobile-web-app-title" content="Futsal Arena">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#08131f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="application-name" content="Futsal Arena"><meta name="apple-mobile-web-app-title" content="Futsal Arena">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="cover.webp">
 <meta name="claude:search" content="Game futsal landscape dengan lobi ala game battle royale. Ada profil pemain, setting grafik, FPS, render, atur posisi tombol, dan pertandingan 5 lawan 5.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap');
@@ -319,7 +317,8 @@ svg.lb,svg.pl{stroke:none}svg.lb text{stroke:none}
 #linfo{left:50%!important;top:17%!important;transform:translateX(-50%);white-space:nowrap}
 #llari,#llompat,#ltangan{width:calc(var(--u)*15);height:calc(var(--u)*15);border-radius:50%;border:3px solid #fff;background:#0b1a2acc}
 #llari{right:24%;bottom:8%}#llompat{right:7%;bottom:36%}#ltangan{right:22%;bottom:34%;background:#1d70d6!important}
-</style></head><body>
+</style></head><body><div id="sampul" style="position:fixed;inset:0;z-index:99999;background:#08131f url(cover.webp) center/contain no-repeat"></div>
+<script>addEventListener('load',()=>setTimeout(()=>document.getElementById('sampul').remove(),1200))</script>
 <div id="stage">
  <div id="lobby">
   <div id="floor" class="abs"></div>
